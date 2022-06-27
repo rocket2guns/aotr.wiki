@@ -6,7 +6,8 @@ As a client, you can bring up the console by pressing the designated key. By def
 
 ## List of Commands
 
-> :information_source: **Question Marks Indicate Optional Variables**: if you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
+> :information_source: **Question Marks Indicate Optional Variables** 
+> If you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
 
 | Command | Description |
 | ------------------------------ | ---------------------------------------------------------------------- |
