@@ -1,5 +1,11 @@
 You can use a variety of commands using either the ingame console in the game client, or the console when running the game as a dedicated server.
 
+## Bringing up the Console
+
+As a client, you can bring up the console by pressing the designated key. By default this is assigned to the ```/``` key. You can configure which key this is set to in the settings menu.
+
+## List of Commands
+
 > :information_source: **Question Marks Indicate Optional Variables**: if you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
 
 | Command | Description |
