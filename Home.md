@@ -1,3 +1,3 @@
 # Art of the Rail (AotR)
 
-* [Dedicated Server Guide]
+* [[Dedicated Server Guide]]
