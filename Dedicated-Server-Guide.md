@@ -21,31 +21,11 @@ You have the following options to run a server as a host:
    4. Download the files 
       ```app_update 1699670 validate```
 
-## Startup Parameters
+## Using Startup Parameters
 
-You can use startup parameters in a batch file or shortcut to control how the server executes, note these also apply to both the game client and the server.
+There are a variety of [[Startup Parameters]] that you can assign to help you operate the dedicated server. See the list for more details.
 
-> :information_source: **Wrap text in quote marks**: text containing spaces should be wrapped in ```"``` quote marks to allow parsing, but quote marks are not required for content not containing spaces. So ```-load mysave``` will work just as well as ```-load "mysave"```
+## Using Console Commands
 
-| Parameter | Build | Description |
-| ------------------------------ |:-----------------:|-----------------------------------------------------------------------------------|
-| ```-batchmode``` | Client | Forces game client to run as a dedicated server |
-| ```-nosplash``` | Client | Disables startup logo screens |
-| ```-new {x} {y}``` | Client, Server | Generates a new world of dimensions ```{x}``` and ```{y}``` |
-| ```-load {filename}``` | Client, Server | Loads the given filename ```{filename}``` |
-| ```-editor``` | Client | Enters the ingame prefab editor immediately on startup, bypassing the main menu |
-| ```-host``` | Client, Server | Attempts to start as host immediately after starting, will be executed after any load parameters regardless of order |
-| ```-join "{address}" "{port}"``` | Client, Server | Attempts to join a game at the given ```{address}``` and ```{port}``` |
-| ```-noauth``` | Client | Disables any authentication methods, such as steam authentication |
-| ```-localfolder "{path}"``` | Client, Server | Executes using the provided ```{path}``` for all local files such as saves, mods, and settings files |
-| ```-name "{name}"``` | Client, Server | Forces the host name to be the provided name, regardless of what is set in the settings file |
-| ```-mods "{modid}" ...``` | Client, Server | Disables all mods and then lods on the names of the provided mods. Mod names should be wrapped in quote marks if containing spaces, and each mod name separated by spaces. Such as ```-mods "myfirstmod" "my second mod"``` |
-| ```-nosound``` | Client | Disables all sounds, useful mainly for testing. Sounds will not be loaded into memory or executed |
-| ```-noimagegen``` | Client | Disables all image generation. UI images will be empty instead |
-| ```-debug``` | Client, Server | Full logs during game execution, useful for testing and debugging but not recommended during normal game execution as can have an impact on performance |
-| ```-info``` | Client, Server | Logs system information automatically into console during startup |
-| ```-nomenuscene``` | Client | Menu scene will not be loaded. The menu itself will be loaded, but background will be blank. Speeds up loading times slightly |
-| ```-developer``` | Client | Enables developer systems such as the ingame prefab editor. Note that these may contain bugs and don't always have a lot of documentation |
-
-[[Console Commands]]
+See [[Console Commands]] for a list of commands you can use. These are entered directly into the console.
 
