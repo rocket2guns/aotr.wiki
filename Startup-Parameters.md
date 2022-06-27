@@ -1,5 +1,16 @@
 You can use startup parameters in a batch file or shortcut to control how the game executes, note these also apply to both the game client and the server.
 
+## Assigning Parameters
+
+These can be done in the windows console app, a BAT file, or including them in shortcut properties under ```target```.
+
+<details>
+<summary>Show</summary>
+<img>https://github.com/rocket2guns/aotr/blob/main/dedicated-server-example.png</img>
+</details>
+
+## List of Startup Parameters
+
 > :information_source: **Wrap text in quote marks**: text containing spaces should be wrapped in ```"``` quote marks to allow parsing, but quote marks are not required for content not containing spaces. So ```-load mysave``` will work just as well as ```-load "mysave"```
 
 | Parameter | Build | Description |
