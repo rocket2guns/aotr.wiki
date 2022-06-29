@@ -74,13 +74,13 @@ No message will be displayed.
 
 #### Message
 
-![](https://github.com/rocket2guns/aotr/blob/main/discord-message.PNG)
+> ![](https://github.com/rocket2guns/aotr/blob/main/discord-message.PNG)
 
 One line of text will be displayed.
 
 #### Embed
 
-![](https://github.com/rocket2guns/aotr/blob/main/discord-embed.PNG)
+> ![](https://github.com/rocket2guns/aotr/blob/main/discord-embed.PNG)
 
 The message will be displayed wrapped in a full discord embed.
 
