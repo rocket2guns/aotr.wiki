@@ -64,6 +64,17 @@ To reduce excessive usage, the dedicated server is hardcoded to operated at a ma
 
 Native discord integration is available for dedicated servers and client installs when hosting. Inside the [[Settings File]] (```settings.ini```) under the ```[DISCORD]``` heading, you will find a variety of important settings for managing discord integration. Full integration is made using both a discord webhook, and discord bot. The webhook is used to handle outbound information, and covers most activities, whereas the discord bot is used for RCON and chat integration.
 
+### Creating a Webhook
+
+On the channel settings, select integrations and proceed to make a webhook. Copy this webhook URL to the settings file and run the server, and the webhook will be used for posting from the game to that discord channel.
+
+<details>
+<summary>:camera: <i>View sample SteamCMD installation or update method</i></summary>
+
+![](
+https://github.com/rocket2guns/aotr/blob/main/discord-webhook.PNG)
+</details>
+
 ### Event Settings Format
 
 Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **%NAME%** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired. Format is the native discord formatting.
