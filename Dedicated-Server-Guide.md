@@ -55,3 +55,11 @@ See [[Console Commands]] for a list of commands you can use. These are entered d
 3. Use ```load``` or ```new``` command (with arguments) to load or start a new game
 4. Wait until game has finished loading, when you see ```game started``` in the console
 5. Begin hosting using the ```starthost``` command
+
+## Discord Integration
+
+Native discord integration is available for dedicated servers and client installs when hosting. Inside the [[Settings File]] (```settings.ini```) under the ```[DISCORD]``` heading, you will find a variety of important settings for managing discord integration. Full integration is made using both a discord webhook, and discord bot. The webhook is used to handle outbound information, and covers most activities, whereas the discord bot is used for RCON and chat integration.
+
+### Event Settings Format
+
+Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **%NAME%** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired.
