@@ -86,6 +86,14 @@ Name of the host, and can be overwritten or directly set instead using a provide
 
 The address where the server will be connected. If blank, the master server will use the address it receives messages from. This can be a url or Ip Address. For now it must be resolvable as an ipV4
 
-### Network Tick
+### HostPort
 
-This is the time between packaging and sending of server state to clients, in miliseconds. So if set to ```100``` then the server will send the packaged state update every 100ms, in other words ten times per second. Lower numbers have an impact on bandwidth. There is little use in values below 50ms, above 100ms players may notice lag. The network update is heavily compressed and optimized in an attempt to send as little information as possible, but the amount of data will steadily increase over time as more vehicles are made in the world.
+The external port, utilizing UDP, which the server will communicate with. All messages are set using UDP.
+
+### NetworkTick
+
+The time between packaging and sending of server state to clients, in miliseconds. So if set to ```100``` then the server will send the packaged state update every 100ms, in other words ten times per second. Lower numbers have an impact on bandwidth. There is little use in values below 50ms, above 100ms players may notice lag. The network update is heavily compressed and optimized in an attempt to send as little information as possible, but the amount of data will steadily increase over time as more vehicles are made in the world.
+
+### FragmentSize
+
+The maximum size of a fragment the server will send in bytes, minus any addressing information. Typically you would never want to exceed ```1024```, as UDP fragments should generally not exceed a total of ```1300``` bytes and additional header information is usually around 250 bytes. For safety with less reliable connections or routers, this value may be set lower.  The server attempts to package as much information into every network message before sending, setting this value smaller may help less robust routers, but substantially increases message overhead.
