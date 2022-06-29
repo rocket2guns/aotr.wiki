@@ -1,5 +1,7 @@
 You can use a variety of commands using either the ingame console in the game client, or the console when running the game as a dedicated server.
 
+> :information_source: **Generating a Help File**: If new commands are added and this is not updated, you can generate a helpfile using the ```helpfile``` command
+
 ## Bringing up the Console
 
 As a client, you can bring up the console by pressing the designated key. By default this is assigned to the ```/``` key. You can configure which key this is set to in the settings menu.
