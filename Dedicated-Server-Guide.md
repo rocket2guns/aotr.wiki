@@ -48,6 +48,8 @@ See [[Console Commands]] for a list of commands you can use. These are entered d
 
 ## Starting a game
 
+> :warning: **Local file locations**: by default the game uses the same local file location, inside documents, whether a client or dedicated server. To override this, use the ```-localFolder "{path}"``` startup parameter to locate all local data in a specific location. This is especially important if you want to run multiple instances of the game from the same install
+
 1. Install the dedicated server as above
 2. Wait until the console says ```ready``` in green text
 3. Use ```load``` or ```new``` command (with arguments) to load or start a new game
