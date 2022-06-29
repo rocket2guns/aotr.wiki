@@ -46,3 +46,10 @@ There are a variety of [[Startup Parameters]] that you can assign to help you op
 
 See [[Console Commands]] for a list of commands you can use. These are entered directly into the console.
 
+## Starting a game
+
+1. Install the dedicated server as above
+2. Wait until the console says ```ready``` in green text
+3. Use ```load``` or ```new``` command (with arguments) to load or start a new game
+4. Wait until game has finished loading, when you see ```game started``` in the console
+5. Begin hosting using the ```starthost``` command
