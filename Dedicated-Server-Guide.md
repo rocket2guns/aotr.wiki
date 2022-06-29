@@ -1,6 +1,6 @@
 This guide is how to run an Art of the Rail dedicated server. Currently only deployed for Windows, but Linux support is being tested and is planned. All commands will work the same within the executable.
 <details>
-<summary>View sample image of Dedicated Server Running</summary>
+<summary>:camera:_View sample image of Dedicated Server Running_</summary>
 
 ![](https://github.com/rocket2guns/aotr/blob/main/dedicated-server-example.png)
 </details>
