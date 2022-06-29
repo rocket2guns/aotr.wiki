@@ -66,7 +66,7 @@ You will need to ensure you have enabled the UDP port your server intends to use
 
 ### Universal Plug and Play (UPnP)
 
-> :warning: **Default is UPnP on**: by default the game will attempt to register the port via UPnP and will show an error if it cannot do this. This is a non-critical error, but if you intend not use (or allow) UPnP you should default it to off.
+> :warning: **Defaulted on**: by default the game will attempt to register the port via UPnP and will show an error if it cannot do this. This is a non-critical error, but if you intend not use (or allow) UPnP you should default it to off.
 
 If UPnP is enabled on your router, and you have set ```UPnP = true``` in the [[Settings File]], then the server will attempt to register the selected port through UPnP. This happens asynchronously. You can query the UPnP state within the game using the ```upnp``` command to see the current state.
 
