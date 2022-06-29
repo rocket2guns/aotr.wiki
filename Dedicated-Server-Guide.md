@@ -56,7 +56,7 @@ See [[Console Commands]] for a list of commands you can use. These are entered d
 4. Wait until game has finished loading, when you see ```game started``` in the console
 5. Begin hosting using the ```starthost``` command
 
-## Dedicated Server FPS
+## FPS Limit
 
 To reduce excessive usage, the dedicated server is hardcoded to operated at a maximum of 24 frames per second (FPS) currently. This may be adjusted in future to coincide with the NetworkTick.
 
