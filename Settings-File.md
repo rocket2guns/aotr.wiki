@@ -1,6 +1,6 @@
 Explanation of some of the more important settings.
 
-## Server Settings
+## Server
 
 ### HostName
 
