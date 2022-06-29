@@ -9,6 +9,7 @@ These can be done in the windows console app, a BAT file, or including them in s
 
 ![](https://github.com/rocket2guns/aotr/blob/main/shortcut-parameters.png)
 </details>
+
 ## List of Startup Parameters
 
 > :information_source: **Wrap text in quote marks**: text containing spaces should be wrapped in ```"``` quote marks to allow parsing, but quote marks are not required for content not containing spaces. So ```-load mysave``` will work just as well as ```-load "mysave"```
