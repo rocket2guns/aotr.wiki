@@ -69,7 +69,7 @@ Native discord integration is available for dedicated servers and client install
 On the channel settings, select integrations and proceed to make a webhook. Copy this webhook URL to the settings file and run the server, and the webhook will be used for posting from the game to that discord channel.
 
 <details>
-<summary>:camera: <i>View sample SteamCMD installation or update method</i></summary>
+<summary>:camera: <i>View example of discord webhook creation</i></summary>
 
 ![](
 https://github.com/rocket2guns/aotr/blob/main/discord-webhook.PNG)
