@@ -8,7 +8,7 @@ By adding ```-batchmode``` as a startup parameter and the client will run as a d
 
 ## Installation
 
-> :warning: **If using prior to release**: You will need to use a steam key and authenticate, or download from the Itch Store, as steam does not make the application available for anonymous download prior to a game being marked as release.
+> :warning: **If using prior to release**: The dedicated server files have been pre-released by Valve on steam for anonymous clients, but the itch store is not live yet. Prior to itch release the files are only available via steamCMD or install
 
 You have the following options to run a server as a host:
 
