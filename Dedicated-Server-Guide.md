@@ -60,6 +60,16 @@ See [[Console Commands]] for a list of commands you can use. These are entered d
 
 To reduce excessive usage, the dedicated server is hardcoded to operated at a maximum of 24 frames per second (FPS) currently. This may be adjusted in future to coincide with the NetworkTick.
 
+## Port Forwarding
+
+You will need to ensure you have enabled the UDP port your server intends to use, both in any firewalls and on your router. This can be done either by forwarding the port, or activating Universal Plug and Play (UPnP) on your router and configuring the server to use this.
+
+### Universal Plug and Play (UPnP)
+
+> :warning: **Default is UPnP on**: by default the game will attempt to register the port via UPnP and will show an error if it cannot do this. This is a non-critical error, but if you intend not use (or allow) UPnP you should default it to off.
+
+If UPnP is enabled on your router, and you have set ```UPnP = true``` in the [[Settings File]], then the server will attempt to register the selected port through UPnP. This happens asynchronously. You can query the UPnP state within the game using the ```upnp``` command to see the current state.
+
 ## Discord Integration
 
 Native discord integration is available for dedicated servers and client installs when hosting. Inside the [[Settings File]] (```settings.ini```) under the ```[DISCORD]``` heading, you will find a variety of important settings for managing discord integration. Full integration is made using both a discord webhook, and discord bot. The webhook is used to handle outbound information, and covers most activities, whereas the discord bot is used for RCON and chat integration.
