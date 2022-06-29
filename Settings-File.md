@@ -1,5 +1,7 @@
 Explanation of some of the more important settings.
 
+The settings file is named ```settings.ini``` and will be generated using defaults if it is not found. Its location is either inside of *My Documents/My Games/Art of the Rail* or wherever the ```-localFolder "{path}"``` [[Startup Parameters]] is set.
+
 ## Server
 
 ### HostName
