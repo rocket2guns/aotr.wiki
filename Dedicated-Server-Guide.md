@@ -62,7 +62,7 @@ Native discord integration is available for dedicated servers and client install
 
 ### Event Settings Format
 
-Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **%NAME%** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired.
+Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **%NAME%** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired. Format is the native discord formatting.
 
 #### Off
 
@@ -72,6 +72,6 @@ No message will be displayed.
 
 One line of text will be displayed.
 
-####
+#### Embed
 
 The message will be displayed wrapped in a full discord embed.
