@@ -5,9 +5,9 @@ This guide is how to run an Art of the Rail dedicated server. Currently only dep
 ![](https://github.com/rocket2guns/aotr/blob/main/dedicated-server-example.png)
 </details>
 
-## Running the Client as a Dedicated Server
+## Starting a Client Install as a Dedicated Server
 
-By adding ```-batchmode``` as a startup parameter and the client will run as a dedicated server.
+By adding ```-batchmode``` as a startup parameter and a client install will run as a dedicated server.
 
 ## Installation
 
