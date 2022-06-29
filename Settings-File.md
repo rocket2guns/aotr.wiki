@@ -1,6 +1,6 @@
 Explanation of some of the more important settings.
 
-The settings file is named ```settings.ini``` and will be generated using defaults if it is not found. Its location is either inside of *My Documents/My Games/Art of the Rail* or wherever the ```-localFolder "{path}"``` [[Startup Parameters]] is set.
+The settings file is named ```settings.ini``` and will be generated using defaults if it is not found. Its location is either inside of *My Documents/My Games/Art of the Rail* or wherever the ```-localFolder "{path}"``` [[Startup Parameters]] is set. Some settings will only be properly applied after a restart of the game. Some settings can be changed using the ```set``` [[Console Commands]].
 
 ## Server
 
