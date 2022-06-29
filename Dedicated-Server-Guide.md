@@ -56,6 +56,10 @@ See [[Console Commands]] for a list of commands you can use. These are entered d
 4. Wait until game has finished loading, when you see ```game started``` in the console
 5. Begin hosting using the ```starthost``` command
 
+## Dedicated Server FPS
+
+To reduce excessive usage, the dedicated server is hardcoded to operated at a maximum of 24 frames per second (FPS) currently. This may be adjusted in future to coincide with the NetworkTick.
+
 ## Discord Integration
 
 Native discord integration is available for dedicated servers and client installs when hosting. Inside the [[Settings File]] (```settings.ini```) under the ```[DISCORD]``` heading, you will find a variety of important settings for managing discord integration. Full integration is made using both a discord webhook, and discord bot. The webhook is used to handle outbound information, and covers most activities, whereas the discord bot is used for RCON and chat integration.
