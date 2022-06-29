@@ -127,4 +127,6 @@ The time between packaging and sending of server state to clients, in milisecond
 
 ### FragmentSize
 
+> :no_entry: **Do not exceed 1024 bytes**: Under most circumstances you will not want to exceed 1024 bytes as you run the risk of providing a connecting router with a UDP packet that is too large to handle, and causing an error
+
 The maximum size of a fragment the server will send in bytes, minus any addressing information. Typically you would never want to exceed ```1024```, as UDP fragments should generally not exceed a total of ```1300``` bytes and additional header information is usually around 250 bytes. For safety with less reliable connections or routers, this value may be set lower.  The server attempts to package as much information into every network message before sending, setting this value smaller may help less robust routers, but substantially increases message overhead.
