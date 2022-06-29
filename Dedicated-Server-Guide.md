@@ -16,7 +16,7 @@ By adding ```-batchmode``` as a startup parameter and the client will run as a d
 You have the following options to run a server as a host:
 
 <details>
-<summary>:camera: <i>View sample SteamCMD installation or update method/i></summary>
+<summary>:camera: <i>View sample SteamCMD installation or update method</i></summary>
 
 ![](https://github.com/rocket2guns/aotr/blob/main/steam-cmd-install-or-update.png)
 </details>
@@ -33,6 +33,12 @@ You have the following options to run a server as a host:
       ```app_update 1699670 validate```
 
 ## Using Startup Parameters
+
+<details>
+<summary>:camera: <i>View sample shortcut parameters</i></summary>
+
+![](https://github.com/rocket2guns/aotr/blob/main/shortcut-parameters.png)
+</details>
 
 There are a variety of [[Startup Parameters]] that you can assign to help you operate the dedicated server. See the list for more details.
 
