@@ -22,7 +22,7 @@ These can be done in the windows console app, a BAT file, or including them in s
 | ```-load {filename}``` | Client, Server | Loads the given filename ```{filename}``` |
 | ```-editor``` | Client | Enters the ingame prefab editor immediately on startup, bypassing the main menu |
 | ```-host {?port}``` | Client, Server | Attempts to start as host immediately after starting, will be executed after any load parameters regardless of order. If provided will use the provided ```{?port}``` regardless of what is in the settings file |
-| ```-join "{address}" "{?port}"``` | Client, Server | Attempts to join a game at the given ```{address}``` and ```{port}``` |
+| ```-join "{address}" "{?port}"``` | Client, Server | Attempts to join a game at the given ```{address}``` and (optional) ```{port}``` |
 | ```-noauth``` | Client | Disables any authentication methods, such as steam authentication |
 | ```-localfolder "{path}"``` | Client, Server | Executes using the provided ```{path}``` for all local files such as saves, mods, and settings files |
 | ```-name "{name}"``` | Client, Server | Forces the host name to be the provided name, regardless of what is set in the settings file |
