@@ -6,7 +6,7 @@ The settings file is named ```settings.ini``` and will be generated using defaul
 
 | Setting | Type | Description |
 | ------------------------------ |:-----------------:|-----------------------------------------------------------------------------------|
-| VehicleWorkerThreads | integer | How many thread workers can be created to move vehicles. Defaults to 75% of the available logical processors on the machine. Setting this to values higher than the number of logical processors is inefficient. |
+| VehicleWorkerThreads | integer | How many thread workers can be created to move vehicles. Defaults to 75% of the available [logical processors](https://unix.stackexchange.com/questions/88283/so-what-are-logical-cpu-cores-as-opposed-to-physical-cpu-cores) on the machine. Setting this to values higher than the number of logical processors is inefficient. |
 | AutosaveInterval | string | Ingame period during which an autosave should occur, can be: *Never, Daily, Weekly, Monthly, HalfYearly, Yearly*. |
 | TrafficSide | string | Which side of the road traffic will drive on, can be: *RightHand* or *LeftHand*. |
 
