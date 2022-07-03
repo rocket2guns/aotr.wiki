@@ -58,7 +58,7 @@ It is important to set ```FragmentSize``` and ```VehicleWorkerThreads``` in [[se
 
 1. Install the dedicated server as above
 2. Wait until the console says ```ready``` in green text
-3. Use ```load``` or ```new``` command (with arguments) to load or start a new game
+3. Use ```load {worldname}``` or ```new {sizex} {sizey}``` commands (replace ```{..}``` with relevant values) to load or start a new game
 4. Wait until game has finished loading, when you see ```game started``` in the console
 5. Begin hosting using the ```starthost``` command
 
