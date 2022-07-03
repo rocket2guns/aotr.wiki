@@ -46,6 +46,12 @@ There are a variety of [[Startup Parameters]] that you can assign to help you op
 
 See [[Console Commands]] for a list of commands you can use. These are entered directly into the console.
 
+## Configuration
+
+You can edit settings directly in the [[settings.ini|Settings File]], or using the ```set {settingname} {settingvalue}``` command in the console. Note that some settings are only applied on starting of hosting, or restarting the game. Most settings will be applied when ```starthost``` is running, so you can use ```stophost```, apply the setting, and then start again.
+
+It is important to set ```FragmentSize``` and ```VehicleWorkerThreads``` in [[settings.ini|Settings File]] correctly for your server. See the page for more information.
+
 ## Starting a game
 
 > :warning: **Local file locations**: by default the game uses the same local file location, inside documents, whether a client or dedicated server. To override this, use the ```-localFolder "{path}"``` startup parameter to locate all local data in a specific location. This is especially important if you want to run multiple instances of the game from the same install
