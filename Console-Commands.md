@@ -30,6 +30,7 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```debug {?scope}``` | sets debug mode to scope: none', audio', signal', block', vehicle', line', node', segment', structure', terrain', fps', report', city' |
 | ```delete {id} {?force}``` | deletes object with given Id |
 | ```disconnect ``` | closes the current network connection to a host, if any |
+| ```discord {action}``` | runs action associated with discord connection, being start', stop', resume' |
 | ```enablecheats {?true/false}``` | sets cheats on or off |
 | ```files {?begin} {?limit}``` | prints all 'files' to the console |
 | ```find {id}``` | centers the camera on the found thing |
