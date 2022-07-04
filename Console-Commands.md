@@ -12,6 +12,7 @@ As a client, you can bring up the console by pressing the designated key. By def
 > If you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
 
 | Command | Description |
+| ------- | ----------- |
 | ```addcargo {id} {cargotype} {quantity}``` | adds the provided cargo to the object specified in the id |
 | ```addfunds {?companyid} {quantity}``` | adds funds to the provided company, or current company if no id provided |
 | ```audiopool {?begin} {?limit}``` | prints all 'audiopool' to the console |
