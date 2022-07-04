@@ -19,6 +19,7 @@ These can be done in the windows console app, a BAT file, or including them in s
 | ```-batchmode``` | Client | Forces game client to run as a dedicated server |
 | ```-nosplash``` | Client | Disables startup logo screens |
 | ```-new {x} {y}``` | Client, Server | Generates a new world of dimensions ```{x}``` and ```{y}``` |
+| ```-play {filename}``` | Client, Server | Loads the given filename ```{filename}``` if exists, otherwise will make a world based on default world size with the provided filename |
 | ```-load {filename}``` | Client, Server | Loads the given filename ```{filename}``` |
 | ```-editor``` | Client | Enters the ingame prefab editor immediately on startup, bypassing the main menu |
 | ```-host {?port}``` | Client, Server | Attempts to start as host immediately after starting, will be executed after any load parameters regardless of order. If provided will use the provided ```{?port}``` regardless of what is in the settings file |
