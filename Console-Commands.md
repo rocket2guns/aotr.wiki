@@ -12,25 +12,24 @@ As a client, you can bring up the console by pressing the designated key. By def
 > If you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
 
 | Command | Description |
-| ------------------------------ | ---------------------------------------------------------------------- |
 | ```addcargo {id} {cargotype} {quantity}``` | adds the provided cargo to the object specified in the id |
 | ```addfunds {?companyid} {quantity}``` | adds funds to the provided company, or current company if no id provided |
 | ```audiopool {?begin} {?limit}``` | prints all 'audiopool' to the console |
 | ```audiosources {?begin} {?limit}``` | prints all 'audiosources' to the console |
 | ```cargotypes {?begin} {?limit}``` | prints all 'cargotypes' to the console |
 | ```checksum ``` | returns the game data checksum allowing the comparison of game data between clients |
-| ```cities {?sortby} {?count}``` | lists all cities in current game; sort by id', name', area' |
+| ```cities {?sortby} {?count}``` | lists all cities in current game; sort by id, name, area |
 | ```clear ``` | clears all console text |
 | ```clearcargo {id} {cargotype}``` | clears the provided cargo type |
 | ```clearreports ``` | clears all financial reports |
 | ```clients {?begin} {?limit}``` | prints all 'clients' to the console |
-| ```companies {?begin} {?limit} {?sortby}``` | lists all companies in current game; sort by id', name', funds', founded' |
+| ```companies {?begin} {?limit} {?sortby}``` | lists all companies in current game; sort by id, name, funds, founded |
 | ```connect {address} {?port}``` | attempts to connect to the provided address; no port entered will use default port |
 | ```date {?date}``` | if provided, sets game date to that provided, if none then displays the current game date |
-| ```debug {?scope}``` | sets debug mode to scope: none', audio', signal', block', vehicle', line', node', segment', structure', terrain', fps', report', city' |
+| ```debug {?scope}``` | sets debug mode to scope: none, audio, signal, block, vehicle, line, node, segment, structure, terrain, fps, report, city |
 | ```delete {id} {?force}``` | deletes object with given Id |
 | ```disconnect ``` | closes the current network connection to a host, if any |
-| ```discord {action}``` | runs action associated with discord connection, being start', stop', resume' |
+| ```discord {?action}``` | if no action provided prints discord state, otherwise runs action; being start, stop, resume |
 | ```enablecheats {?true/false}``` | sets cheats on or off |
 | ```files {?begin} {?limit}``` | prints all 'files' to the console |
 | ```find {id}``` | centers the camera on the found thing |
@@ -67,12 +66,12 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```showprofiler {?true/false}``` | sets render info state |
 | ```splineclasses {?begin} {?limit}``` | prints all 'splineclasses' to the console |
 | ```starthost {?port}``` | begins hosting the game on the provided port, or the default if none entered |
-| ```stations {?sortby} {?count}``` | lists all stations in current game; sort by id', name', company', revenue' |
+| ```stations {?sortby} {?count}``` | lists all stations in current game; sort by id, name, company, revenue |
 | ```stophost ``` | stops hosting |
 | ```systeminfo ``` | prints system information to console |
 | ```threads {?begin} {?limit}``` | prints all 'threads' to the console |
 | ```timescale {?value}``` | sets the game speed scale; no entered value returns current speed |
 | ```unpause ``` | will unpause the game (including for clients) |
 | ```upnp ``` | returns universal plug and play (upnp) state |
-| ```vehicles {?sortby} {?count}``` | lists all vehicles in current game; sort by id', name', company', revenue' |
+| ```vehicles {?sortby} {?count}``` | lists all vehicles in current game; sort by id, name, company, revenue |
 | ```version ``` | returns the game version |
