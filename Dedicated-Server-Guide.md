@@ -42,9 +42,13 @@ You have the following options to run a server as a host:
 
 There are a variety of [[Startup Parameters]] that you can assign to help you operate the dedicated server. See the list for more details.
 
+### Quick Start Parameter Example
+
 A quick startup parameter to create a new world, or load one if it exists, and host a game looks as follows:
 
 `aotr.exe -play "my world" -host`
+
+This will try and load "my world", and if that can't be found, it will create a default world and use "my world" as a save name. The next time the game runs, it will find a world called "my world" and will load it, instead of making a new one.
 
 ## Using Console Commands
 
