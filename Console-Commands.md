@@ -20,11 +20,14 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```cargotypes {?begin} {?limit}``` | prints all 'cargotypes' to the console |
 | ```checksum ``` | returns the game data checksum allowing the comparison of game data between clients |
 | ```cities {?sortby} {?count}``` | lists all cities in current game; sort by id, name, area |
+| ```citytemplates {?begin} {?limit}``` | prints all 'citytemplates' to the console |
+| ```cleanuproads {id}``` | forces road cleanup for provided city |
 | ```clear ``` | clears all console text |
 | ```clearcargo {id} {cargotype}``` | clears the provided cargo type |
 | ```clearreports ``` | clears all financial reports |
 | ```clients {?begin} {?limit}``` | prints all 'clients' to the console |
 | ```companies {?begin} {?limit} {?sortby}``` | lists all companies in current game; sort by id, name, funds, founded |
+| ```compositions {?begin} {?limit}``` | prints all 'compositions' to the console |
 | ```connect {address} {?port}``` | attempts to connect to the provided address; no port entered will use default port |
 | ```date {?date}``` | if provided, sets game date to that provided, if none then displays the current game date |
 | ```debug {?scope}``` | sets debug mode to scope: none, audio, signal, block, vehicle, line, node, segment, structure, terrain, fps, report, city |
@@ -32,13 +35,18 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```disconnect ``` | closes the current network connection to a host, if any |
 | ```discord {?action}``` | if no action provided prints discord state, otherwise runs action; being start, stop, resume |
 | ```enablecheats {?true/false}``` | sets cheats on or off |
+| ```expand {id} {?count}``` | tries to force the provided thing to expand, repeated by count if provided |
+| ```expandat {id} {x} {y}``` | tries to force the provided thing to expand at a specific location |
 | ```files {?begin} {?limit}``` | prints all 'files' to the console |
 | ```find {id}``` | centers the camera on the found thing |
+| ```flushupnp {port}``` | flushes universal plug and play (upnp) mappings for the provided port |
 | ```follow {id}``` | sets the camera to follow the found thing |
 | ```generatelanguage {locale}``` | creates a blank language file for provided locale |
 | ```help {?begin} {?limit}``` | prints all 'help' to the console |
 | ```helpfile ``` | generates a help file in markdown format |
+| ```imguidebugframe ``` | enables verbose imgui debugging for one frame |
 | ```kick {clientId}``` | disconnects the client from the game |
+| ```languages {?begin} {?limit}``` | prints all 'languages' to the console |
 | ```load {?savename}``` | loads the world with the provided save name; if none uses quick or last save name |
 | ```loadsettings ``` | loads the current settings to file |
 | ```logtoclipboard ``` | copies the content of the console buffer to the system clipboard buffer |
@@ -53,7 +61,9 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```pause ``` | will pause the game (including for clients) |
 | ```previousmusic ``` | plays the previous music track |
 | ```quit ``` | immediately quits the game without any prompts |
+| ```recover {vehicleId}``` | moves the vehicle to the nears vehicle depot |
 | ```resetaudiopool ``` | resets state of audio pool |
+| ```resetprofiler ``` | resets statistics used in debuggers and threads |
 | ```restart ``` | restarts the game completely |
 | ```save {?savename}``` | saves the current game using the provided save name; if none uses quick or last save name |
 | ```savesettings ``` | saves the current settings to file |
@@ -72,7 +82,9 @@ As a client, you can bring up the console by pressing the designated key. By def
 | ```systeminfo ``` | prints system information to console |
 | ```threads {?begin} {?limit}``` | prints all 'threads' to the console |
 | ```timescale {?value}``` | sets the game speed scale; no entered value returns current speed |
+| ```toggleimguidebug ``` | toggles verbose imgui debugging |
 | ```unpause ``` | will unpause the game (including for clients) |
 | ```upnp ``` | returns universal plug and play (upnp) state |
 | ```vehicles {?sortby} {?count}``` | lists all vehicles in current game; sort by id, name, company, revenue |
 | ```version ``` | returns the game version |
+
