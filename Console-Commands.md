@@ -9,7 +9,10 @@ As a client, you can bring up the console by pressing the designated key. By def
 ## List of Commands
 
 > :information_source: **Question Marks Indicate Optional Variables** 
-> If you see a quotation mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
+> If you see a question mark before a command variable it designates that variable as being optional, and does not need to be included for the command to work
+
+> :information_source: **Wrapped multi-word strings** 
+> If a variable will contain multiple words as part of a string, make sure you wrap it with quotation marks. For example, ```new "my world"```.
 
 | Command | Description |
 | ------- | ----------- |
