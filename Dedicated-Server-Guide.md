@@ -82,6 +82,8 @@ You will need to ensure you have enabled the UDP host port your server intends t
 
 ### Query Port (TCP)
 
+> :information_source: **Optional**: this setting is not required to run a server but will help players measure how far away the server is.
+
 This port is option, but enabling it will allow users to ping your server and measure the response time. This is useful for players to sort and find servers that are close to them. In order for this to work, you need to ensure this port is open using TCP on any firewalls and your router. UPnP is not enabled for this, so you will only be able to do this you can ensure it is port forwarded correctly. It is not essential to host.
 
 ### Universal Plug and Play (UPnP)
