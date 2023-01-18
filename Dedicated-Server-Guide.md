@@ -76,11 +76,17 @@ To reduce excessive usage, the dedicated server is hardcoded to operated at a ma
 
 ## Port Forwarding
 
-You will need to ensure you have enabled the UDP port your server intends to use, both in any firewalls and on your router. This can be done either by forwarding the port, or activating Universal Plug and Play (UPnP) on your router and configuring the server to use this.
+### Host Port (UDP)
+
+You will need to ensure you have enabled the UDP host port your server intends to use, both in any firewalls and on your router. This can be done either by forwarding the port, or activating Universal Plug and Play (UPnP) on your router and configuring the server to use this. Without this port being open nobody will be able to connect and play on your server.
+
+### Query Port (TCP)
+
+This port is option, but enabling it will allow users to ping your server and measure the response time. This is useful for players to sort and find servers that are close to them. In order for this to work, you need to ensure this port is open using TCP on any firewalls and your router. UPnP is not enabled for this, so you will only be able to do this you can ensure it is port forwarded correctly. It is not essential to host.
 
 ### Universal Plug and Play (UPnP)
 
-> :warning: **Defaulted on**: by default the game will attempt to register the port via UPnP and will show an error if it cannot do this. This is a non-critical error, but if you intend not use (or allow) UPnP you should default it to off.
+> :warning: **Defaulted on**: by default the game will attempt to register the host port via UPnP and will show an error if it cannot do this. This is a non-critical error, but if you intend not use (or allow) UPnP you should default it to off.
 
 If UPnP is enabled on your router, and you have set ```UPnP = true``` in the [[Settings File]], then the server will attempt to register the selected port through UPnP. This happens asynchronously. You can query the UPnP state within the game using the ```upnp``` command to see the current state.
 
