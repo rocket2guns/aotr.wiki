@@ -98,6 +98,8 @@ Native discord integration is available for dedicated servers and client install
 
 ### Creating a Webhook
 
+> :information_source: **Use for Webhooks**: Bots are used to _write_ to discord channels. If you want to read the chat in the game or a status, and print it a discord channel you will need a webhook.
+
 On the channel settings, select integrations and proceed to make a webhook. Copy this webhook URL to the settings file and run the server, and the webhook will be used for posting from the game to that discord channel.
 
 <details>
@@ -106,6 +108,18 @@ On the channel settings, select integrations and proceed to make a webhook. Copy
 ![](
 https://github.com/rocket2guns/aotr/blob/main/discord-webhook.PNG)
 </details>
+
+### Creating a Bot
+
+> :information_source: **Use for Bots**: Bots are used to _read_ from discord channels. If you want to read the chat in a discord channel, and print it in the game, or setup a discord remote console - you will need to create a discord bot and set its token.
+
+1. Turn on ```Developer mode``` in your Discord account.
+1. Click on ```Discord API```.
+1. In the Developer portal, click on ```Applications``` and make a bot.
+1. Collect the Bot Token and add to the ```BotToken``` in [[Settings File]] (```settings.ini```)
+1. Add permissions for the bot.
+1. Name the bot and then click ```Create```.
+1. Select your server to add your bot to it, ensuring permissions are set correctly.
 
 ### Event Settings Format
 
