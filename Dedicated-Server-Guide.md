@@ -109,9 +109,9 @@ https://github.com/rocket2guns/aotr/blob/main/discord-webhook.PNG)
 
 ### Event Settings Format
 
-> :warning: **Formatting for Variables**: variables used in event messages are contained within two percent symbols and in capitals, such as ```%NAME%``` and must not be translated or changed in order to work
+> :warning: **Formatting for Variables**: variables used in event messages are contained within two brackets and in capitals, such as ```{NAME}``` and must not be translated or changed in order to work. Use the ```parsedvariables``` command to see a list of all variables you can use.
 
-Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **%NAME%** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired. Format is the native discord formatting.
+Inside the game client you can change the settings easily, inside the INI file you can also make changes if you follow the format. Each setting contains a key name and its setting, such as ```OnConnected``` also contains a list delimetered with ```,```. Specifically ```Message``` by default, and then a string ```:satellite_orbital: **{NAME}** connected```. The last item (text) can be configured as needed, using discord emoji settings in whatever language is desired. Format is the native discord formatting.
 
 #### Off
 
