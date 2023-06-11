@@ -14,8 +14,7 @@ These are defined under ```<Materials>``` tags. Here you define the material you
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
 | ```Diffuse``` | Standard material drawing a texture on a mesh | ```<Texture>``` path to diffuse texture |
-| ```DiffuseColorMask``` | Uses a base texture with custom coloring using the provided mask | ```<Texture>``` path to diffuse texture
-```<Mask>``` path to mask texture |
+| ```DiffuseColorMask``` | Uses a base texture with custom coloring using the provided mask | ```<Texture>``` path to diffuse texture <br/> ```<Mask>``` path to mask texture |
 | ```DiffuseArray``` | Uses a texture array and draws using the provided index | ```<Texture>``` each one is a path to diffuse texture, and there can be as many items in this array as you would like to use |
 | ```DiffuseBlended``` | Uses an alpha channel to blend with the terrain | ```<Texture>``` path to diffuse texture |
 | ```Depth``` | Writes mesh to depth buffer, used to cut holes in terrain visually | |
