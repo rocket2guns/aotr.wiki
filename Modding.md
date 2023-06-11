@@ -13,13 +13,13 @@ Data for the game is loaded from XML files located within the mod folder. This d
 These are defined under ```<Materials>``` tags. Here you define the material you want to use later on a mesh and can choose from predefined shader types in the game. Depending on the type of material there can be additional data to define as well, such as links to textures.
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
-| ```Diffuse``` | Standard material drawing a texture on a mesh | ```Texture``` path to diffuse texture |
-| ```DiffuseColorMask``` | Uses a base texture with custom coloring using the provided mask | ```Texture``` path to diffuse texture
-```Mask``` path to mask texture |
-| ```DiffuseArray``` | Uses a texture array and draws using the provided index | ```Texture``` each one is a path to diffuse texture, and there can be as many items in this array as you would like to use |
-| ```DiffuseBlended``` | Uses an alpha channel to blend with the terrain | ``Texture``` path to diffuse texture |
+| ```Diffuse``` | Standard material drawing a texture on a mesh | ```<Texture>``` path to diffuse texture |
+| ```DiffuseColorMask``` | Uses a base texture with custom coloring using the provided mask | ```<Texture>``` path to diffuse texture
+```<Mask>``` path to mask texture |
+| ```DiffuseArray``` | Uses a texture array and draws using the provided index | ```<Texture>``` each one is a path to diffuse texture, and there can be as many items in this array as you would like to use |
+| ```DiffuseBlended``` | Uses an alpha channel to blend with the terrain | ```<Texture>``` path to diffuse texture |
 | ```Depth``` | Writes mesh to depth buffer, used to cut holes in terrain visually | |
-| ```Tree``` | Used for rendering trees, swaying them on the GPU to simulate wind | ``Texture``` path to diffuse texture |
+| ```Tree``` | Used for rendering trees, swaying them on the GPU to simulate wind | ``<Texture>``` path to diffuse texture |
 | ```Atlas``` | Legacy and not recommended. Allows a single texture to be used as a texture atlas. Recommend use of ```DiffuseArray``` instead. | |
 
 ### Meshes
