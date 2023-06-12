@@ -46,7 +46,7 @@ These are defined within ```Meshes``` tags or defined inline within a Prefab def
 The following values can be set. Note they are either attributes or elements:
 | Setting | Value Type | Description |
 | --- | -------- | ------------------------ |
-| ```Type``` | Attribute | Special definition of what type of mesh it is, mostly only relevant for specialist Prefab definitions, being ```Default```, ```Entrance```, ```Pillar```, ```Connector```, or ```FlatSpline``` |
+| ```Type``` | Attribute | Special definition of what type of mesh it is, mostly only relevant for specialist Prefab definitions, being ```Default```, ```Entrance```, ```Pillar```, ```Connector```, or ```FlatSpline```. Certain Prefab types will allow specialist definitions, for example Tunnel and Bridge prefabs allow ```Entrance``` mesh definitions. |
 | ```Shadows``` | Attribute | When false, disables mesh from drawing shadows. Good optimization for smaller meshes. Can all be disabled directly on the visualizer as well. Only turn off in the mesh definition if you never want that mesh casting shadows when used, otherwise you can define this per instance on the visualizer definition itself |
 | ```Path``` | Element | Path to OBJ mesh file |
 | ```Scale``` | Element | Scale value applied to the model during import |
