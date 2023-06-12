@@ -18,6 +18,8 @@ These are defined under ```<Materials>``` tags. Here you define the material you
       <Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>
     </Material>
 
+### Material Types
+You can define the material type as an ```xsi:type``` attribute on the definition, from the following:
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
 | ```Diffuse``` | Standard material drawing a texture on a mesh | ```<Texture>``` path to diffuse texture |
@@ -30,6 +32,18 @@ These are defined under ```<Materials>``` tags. Here you define the material you
 
 ### Meshes
 These are defined within ```Meshes``` tags or defined inline within a Prefab definition. They can be defined with an ```Id``` attribute that adds them to a database, allowing you to reference them throughout any files. Inline definitions do not need the Id, and will be a "one time" use. Generally it is preferable to define the mesh directly so you can look it up later, if need be. Best practice is to do this within ```Meshes``` rather than inline, as then all the mesh definitions are in one place.
+
+### Sample Mesh Definition
+    <Mesh Id="EMDSD9Details">
+      <Path>Vehicles\Meshes\emd_sd9_details.obj</Path>
+      <Scale>0.5000</Scale>
+      <SmoothAngle>50</SmoothAngle>
+      <RenderDistance>40</RenderDistance>
+      <Material Id="EMDSD9" />
+    </Mesh>
+
+### Setting Types
+The following values can be set. Note they are either attributes or elements:
 | Setting | Value Type | Description |
 | --- | -------- | ------------------------ |
 | ```Type``` | Attribute | Special definition of what type of mesh it is, mostly only relevant for specialist Prefab definitions, being ```Default```, ```Entrance```, ```Pillar```, ```Connector```, or ```FlatSpline``` |
