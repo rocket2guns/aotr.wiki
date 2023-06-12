@@ -1,3 +1,12 @@
+## Data Structure
+Game data for mods and the core game are the same effectively. Core data is (currently) always loaded, being data located in the ```StreamingAssets\Data``` folder. Everything from the ```My Documents\My Games\Art of the Rail\Mods``` folder or via steam subscription will be loaded as a mod. This data can be either loaded as a ```ModPack``` or a ```ModFolder```.
+
+### ModFolders
+These are uncompressed mods. Any folder inside ```Mods``` or ```Data``` that has a ```define.mod``` file will be treated as a mod. Ideally, mods will be loaded as a ```ModPack```, but ```ModFolders``` are useful because you can edit the data easily without having to pack the file. Publishing your mod on the steam workshop, or packing it, will turn it into a ```ModPack``` for easy release to the community.
+
+### ModPacks
+These are packed mod folders. They are packed using the standard ```Zip``` libraries. You can update the ```ModPacks``` yourself or peak into them using any zipping tools. The game loads these at runtime and most data is processed and stored in memory, only large audio files may be streamed directly from the zip during runtime.
+
 ## define.mod File
 | Setting| Description |
 | ------- | ----------- |
