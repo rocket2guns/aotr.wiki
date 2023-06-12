@@ -1,5 +1,8 @@
 ## Data Structure
-Game data for mods and the core game are the same effectively. Core data is (currently) always loaded, being data located in the ```StreamingAssets\Data``` folder. Everything from the ```My Documents\My Games\Art of the Rail\Mods``` folder or via steam subscription will be loaded as a mod. This data can be either loaded as a ```ModPack``` or a ```ModFolder```.
+Game data for mods and the core game are the same effectively. Core data is (currently) always loaded, being data located in the ```aotr_Data\StreamingAssets\Data``` folder. Everything from the ```My Documents\My Games\Art of the Rail\Mods``` folder or via steam subscription will be loaded as a mod. This data can be either loaded as a ```ModPack``` or a ```ModFolder```.
+
+### How to Unpack Game Data
+To get started modding, it is easiest to look at the existing game data. Navigate to the install location of *Art of the Rail* and find the ```aotr_Data\StreamingAssets\Data\``` folder. Inside here you will see a bunch of ```*.modpack``` files. Copy the ones you want to your ```My Documents\Art of the Rail\mods\``` folder, and then using your favorite zipping tool, unzip the file to a folder.
 
 ### ModFolders
 These are uncompressed mods. Any folder inside ```Mods``` or ```Data``` that has a ```define.mod``` file will be treated as a mod. Ideally, mods will be loaded as a ```ModPack```, but ```ModFolders``` are useful because you can edit the data easily without having to pack the file. Publishing your mod on the steam workshop, or packing it, will turn it into a ```ModPack``` for easy release to the community.
