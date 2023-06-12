@@ -59,6 +59,8 @@ The following values can be set. Note they are either attributes or elements:
 
 ### Prefabs
 
+> :information_source: Visit [[Prefabs]] for more information.
+
 Prefabs are assets loaded into the game. There are a variety of dummy prefabs, and you choose which one to instantiate with based on it's type. What kind of prefab it is greatly alters what values can be loaded with it, therefore see the main [[Prefabs]] page for the outline of how to define these.
 
 ### Sounds
