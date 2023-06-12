@@ -33,6 +33,8 @@ You can define the material type as an ```xsi:type``` attribute on the definitio
 ### Meshes
 These are defined within ```Meshes``` tags or defined inline within a Prefab definition. They can be defined with an ```Id``` attribute that adds them to a database, allowing you to reference them throughout any files. Inline definitions do not need the Id, and will be a "one time" use. Generally it is preferable to define the mesh directly so you can look it up later, if need be. Best practice is to do this within ```Meshes``` rather than inline, as then all the mesh definitions are in one place.
 
+> :warning: **Bug currently flips an axis**: A current bug with the mesh import flips the x axis. This will be solved in future and a flipping value will be included in the definition, set to default. So this means for now, you may need to flip the x-axis in your model for it to look right.
+
 ### Sample Mesh Definition
     <Mesh Id="EMDSD9Details">
       <Path>Vehicles\Meshes\emd_sd9_details.obj</Path>
