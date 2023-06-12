@@ -17,10 +17,12 @@ These are defined under ```<Materials>``` tags. Here you define the material you
 
 </details>
 
-`<Material xsi:type="DiffuseColorMask" Id="EMDSD9">`
-     `<Texture>Vehicles\Textures\EMD_SD9_diff.png</Texture>`
-     `<Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>`
-`</Material>`
+`
+<Material xsi:type="DiffuseColorMask" Id="EMDSD9">
+  <Texture>Vehicles\Textures\EMD_SD9_diff.png</Texture>
+  <Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>
+</Material>
+`
 
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
