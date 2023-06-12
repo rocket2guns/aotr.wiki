@@ -14,11 +14,13 @@ These are defined under ```<Materials>``` tags. Here you define the material you
 
 <details>
 <summary>:information_source: <i>View sample material definition</i></summary>
+
+</details>
+
 `<Material xsi:type="DiffuseColorMask" Id="EMDSD9">`
      `<Texture>Vehicles\Textures\EMD_SD9_diff.png</Texture>`
      `<Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>`
 `</Material>`
-</details>
 
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
