@@ -1,6 +1,6 @@
 Detailed explaination of different prefab types and their values
 
-## RailVehicle
+## RailVehicle & RoadVehicle
 
 A powered rail vehicle prefab. The main difference from a ```RoadVehicle``` is around collision handling. ```RailVehicle``` will not be able to to stop and will cause a collision. Other than that, the values loaded are roughly the same between the two.
 
