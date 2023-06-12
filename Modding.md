@@ -29,6 +29,17 @@ These are defined under ```<Materials>``` tags. Here you define the material you
 | ```Atlas``` | Legacy and not recommended. Allows a single texture to be used as a texture atlas. Recommend use of ```DiffuseArray``` instead. | |
 
 ### Meshes
+These are defined within ```Meshes``` tags or defined inline within a Prefab definition. They can be defined with an ```Id``` attribute that adds them to a database, allowing you to reference them throughout any files. Inline definitions do not need the Id, and will be a "one time" use. Generally it is preferable to define the mesh directly so you can look it up later, if need be. Best practice is to do this within ```Meshes``` rather than inline, as then all the mesh definitions are in one place.
+| Setting | Value Type | Description |
+| --- | -------- | ------------------------ |
+| Type | Attribute | Special definition of what type of mesh it is, mostly only relevant for specialist Prefab definitions, being ```Default```, ```Entrance```, ```Pillar```, ```Connector```, or ```FlatSpline``` |
+| Shadows | Attribute | When false, disables mesh from drawing shadows. Good optimization for smaller meshes. Can all be disabled directly on the visualizer as well. Only turn off in the mesh definition if you never want that mesh casting shadows when used, otherwise you can define this per instance on the visualizer definition itself |
+| Path | Element | Path to OBJ mesh file |
+| Scale | Element | Scale value applied to the model during import |
+| SmoothAngle | Element | Smoothing does not currently import correctly from the OBJ, so you need to define a smooth value. Set to 0 to disable smoothing completely during import and preserve hard edges |
+| Material | Element | Reference to the material to be used with the mesh |
+| RenderDistance | Element | The maximum distance which the mesh will be rendered, use this to ensure the mesh is turned off when it is too far from the camera to be seen |
+
 
 ### Prefabs
 
