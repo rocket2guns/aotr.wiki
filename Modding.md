@@ -13,11 +13,10 @@ Data for the game is loaded from XML files located within the mod folder. This d
 These are defined under ```<Materials>``` tags. Here you define the material you want to use later on a mesh and can choose from predefined shader types in the game. Depending on the type of material there can be additional data to define as well, such as links to textures. The ```Id``` value in the definition is a unique key that can be used to reference that material later.
 
 > :information_source: <i>Sample material definition</i>
-
-    <Material xsi:type="DiffuseColorMask" Id="EMDSD9">
-      <Texture>Vehicles\Textures\EMD_SD9_diff.png</Texture>
-      <Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>
-    </Material>
+>    <Material xsi:type="DiffuseColorMask" Id="EMDSD9">
+>      <Texture>Vehicles\Textures\EMD_SD9_diff.png</Texture>
+>      <Mask>Vehicles\Textures\EMD_SD9_mask.png</Mask>
+>    </Material>
 
 | Material Type | Description | Settings |
 | ------- | ----------- | -------- |
